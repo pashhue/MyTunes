@@ -5,6 +5,7 @@ plugins {
 android {
     namespace = "app.mytunes"
     compileSdk = 37
+    compileSdkMinor = 2
     defaultConfig {
         applicationId = "app.mytunes"
         minSdk = 29
